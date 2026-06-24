@@ -1,0 +1,17 @@
+import time
+import random
+import os
+import math
+import sys
+
+HEART_RATE = 0.6
+MAX_BLOOD = 0.3
+CHARS = ["@", "#", "$", "%", "&"]
+RED = "\033[31m"
+BRIGHT_RED = "\033[91m"
+RESET = "\033[0m"
+CLEAR = "\033[2J\033[H"
+
+def get_center():
+    cols, lines = get_terminal_size()
+    return cols // 2, lines // 2
